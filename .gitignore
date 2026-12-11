@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.pyc
+backend/models/*
+!backend/models/chennai_walk.graphml
+*.pkl
+.DS_Store
+
+backend/cache/
